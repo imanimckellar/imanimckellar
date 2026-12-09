@@ -5,7 +5,7 @@ I'm a Computer Science student at **UMBC** (University of Maryland, Baltimore Co
 ### 🔧 What I'm working on
 - Operating systems coursework (CMSC 421): shells, system calls, kernel modules
 - Database systems (CMSC 461): designing and building a relational database app
-- A Roblox arena game written in Luau
+- Roblox games in Luau (see Blackwood and Sword Toss below)
 
 ### 🛠️ Languages and tools
 - **Languages:** C · Python · Java · SQL · Luau
@@ -16,6 +16,8 @@ I'm a Computer Science student at **UMBC** (University of Maryland, Baltimore Co
 | Project | Description |
 |---|---|
 | [simple-linux-shell](https://github.com/imanimckellar/simple-linux-shell) | A Unix-style shell in C with fork/exec process launching, quote-aware parsing, command history and `/proc` built-ins |
+| [blackwood-roblox](https://github.com/imanimckellar/blackwood-roblox) | Co-op ghost-hunting horror game for Roblox (Luau): ghost AI, UV-light clues, sanity, haunting events and matchmaking |
+| [sword-toss-roblox](https://github.com/imanimckellar/sword-toss-roblox) | Roblox sword-throwing simulator (Luau): 3 worlds, server-authoritative gameplay, DataStore saving, pets and leaderboards |
 
 ### 📫 Connect with me
 - 🎓 UMBC Computer Science, B.S. in progress
